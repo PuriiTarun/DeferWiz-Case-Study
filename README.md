@@ -12,6 +12,8 @@ DeferWiz connects students, faculty, administrators and proctors in one applicat
 
 <img src="assets/project-result.svg" alt="Second place out of 32 teams; four-person team; IEEE recognition" width="100%">
 
+DeferWiz placed second among 32 teams in the April 2026 Software Engineering Competition (Android Applications Development). I received a second-place certificate signed by the chair of the IEEE Northern Canada Section Computer Society & Communications Society Joint Chapter. The 32-team count is based on our team's account of the competition.
+
 ## From request to exam day
 
 <img src="assets/exam-journey.svg" alt="Student submits a request, faculty reviews it, administrators coordinate the session, proctors manage attendance" width="100%">

@@ -8,7 +8,9 @@
 
 <img src="assets/project-result.svg" alt="Second place out of 32 teams, IEEE recognition and four-person team" width="100%">
 
-DeferWiz was developed as a four-person software engineering project. The team placed second out of 32 teams in the project competition and received IEEE recognition.
+DeferWiz was developed as a four-person software engineering project. The team placed second in the April 2026 Software Engineering Competition (Android Applications Development). The 32-team count is based on our team's account of the competition.
+
+Tarun Puri received a certificate for second place signed by Mahmoud Elsaadany, PhD, PEng, Chair of the IEEE Northern Canada Section Computer Society & Communications Society Joint Chapter. The certificate names Tarun and the competition; it does not independently confirm the 32-team count or name the project.
 
 ## Development team
 
@@ -26,6 +28,6 @@ The original source code, APK and backend configuration are not included. No lic
 
 ## Before public release
 
-The exact competition and IEEE recognition wording still needs confirmation. Publication of team-created application material may be subject to any applicable team, course or university permissions, independently of who created the screenshots and branding.
+The competition and IEEE certificate wording has been checked against Tarun's April 2026 certificate. Publication of team-created application material may be subject to any applicable team, course or university permissions, independently of who created the screenshots and branding.
 
 [Return to the case study](README.md)
