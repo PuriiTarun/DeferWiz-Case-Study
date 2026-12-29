@@ -1,7 +1,14 @@
-# Attribution and permissions
+# Team credits
 
-Original project: DeferWiz, developed January to April 2026 by Mujtaba Nadeem, Ralph Francisco, Micah Brink and Tarun Puri for MacEwan University.
+DeferWiz was a group project built at MacEwan University between January and April 2026.
 
-This document-only case study is written from my perspective, but the product and competition result were team achievements. The original project has its own repository and licensing context. Its source code, APK, database, branding and app assets are not redistributed here. The original LICENSE file and any course/university, teammate and third-party ownership restrictions must be reviewed before choosing a public case-study license or publishing team-produced screenshots.
+The team was:
 
-No source-code license for the original app is granted by this case study.
+- Tarun Puri
+- Mujtaba Nadeem
+- Ralph Francisco
+- Micah Brink
+
+The project placed second among 32 teams in the competition. That result belongs to the whole team.
+
+This repository is my portfolio write-up, not a copy of the original project. It doesn't include the team's source code, APK, or backend configuration. Before this case study is published publicly, we still need to confirm permission to share the team-produced screenshots and branding. This write-up doesn't grant a license to the original application's code.
