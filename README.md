@@ -3,65 +3,63 @@
 </p>
 
 <p align="center">
-  <strong>An Android app for managing deferred exams.</strong>
+  <strong>Exam deferrals, from request to scheduling, in one Android app.</strong>
 </p>
 
 <p align="center">
-  Kotlin · Jetpack Compose · Supabase · PostgreSQL
+  Kotlin | Jetpack Compose | Supabase | PostgreSQL
 </p>
 
-## The project
+## About DeferWiz
 
-DeferWiz started with a problem we knew from university: arranging a deferred exam can mean going back and forth between forms, emails, and different people.
+DeferWiz was our software engineering project at MacEwan University in early 2026. We wanted to make the exam deferral process easier to manage without relying on a chain of emails and forms.
 
-We built an Android app to bring those steps together. Students can submit a request and check its progress. Faculty can manage requests and availability, while administrators can organize exam sessions.
+Students can submit a request and check its progress. Faculty can review requests and set their availability. Administrators can manage exam sessions and see what's happening across the app.
 
-We developed DeferWiz as a four-person software engineering project at MacEwan University in early 2026. Our team placed second out of 32 teams in the project competition.
+Our four-person team placed **second out of 32 teams** in the project competition.
 
-## Inside the app
+## The app
 
 <p align="center">
-  <img src="assets/product-overview.webp" alt="DeferWiz welcome screen, faculty tools, and accessibility settings" width="100%">
+  <img src="assets/product-overview.webp" alt="Welcome screen, faculty tools, and accessibility settings in DeferWiz" width="100%">
 </p>
 
-### Accounts and scheduling
+**Accounts and scheduling**
 
-I worked on registration, sign-in, account verification, password recovery, and two-factor authentication. I also worked across the app's navigation and settings. Faculty can set availability for exam sessions.
+The app includes registration, account verification, password recovery, and two-factor authentication. Faculty can also set their availability for deferred exams.
 
 <p align="center">
-  <img src="assets/workflow-details.webp" alt="Registration and faculty availability screens" width="100%">
+  <img src="assets/workflow-details.webp" alt="Registration and faculty scheduling screens" width="100%">
 </p>
 
-### Student requests and administration
+**Student requests and administration**
 
-Students can enter the exam details and explain why they need a deferral. The administrator view includes an overview of requests and exam activity.
+Students can enter their course and exam details and explain their request. Administrators have tools for reviewing activity and organizing sessions.
 
 <p align="center">
-  <img src="assets/student-admin-workflows.webp" alt="Student deferral request form and administrator analytics screen" width="100%">
+  <img src="assets/student-admin-workflows.webp" alt="Student request form and administrator analytics" width="100%">
 </p>
 
-## My work
+## What I built
 
-I spent a large part of the project building the Android interface and connecting it to the app's authentication and data services.
+I worked on much of the Android interface, particularly the account and authentication flows, navigation, settings, and accessibility features. I also connected screens to Supabase and helped test and debug the app.
 
-My work included account flows, TOTP two-factor authentication, screen navigation, accessibility settings, Supabase integration, and testing and debugging. Other parts of the app, including messaging, dashboards, and NFC attendance, were developed across the team.
+Other features, including messaging, dashboards, and NFC attendance, were developed across the team.
 
-I've described my work in more detail in [Contributions](docs/CONTRIBUTIONS.md).
+You can read more about my involvement in [my contributions](docs/CONTRIBUTIONS.md).
 
-## Under the hood
+## Technology
 
-- **Android:** Kotlin, Jetpack Compose
-- **Accounts:** Supabase Auth, email verification, TOTP
-- **Data:** Supabase and PostgreSQL
-- **App logic:** ViewModels, coroutines, StateFlow
-- **Attendance:** NFC integration
+| Area | Used |
+| --- | --- |
+| Android | Kotlin, Jetpack Compose |
+| Authentication | Supabase Auth, email verification, TOTP |
+| Database | PostgreSQL |
+| App state | ViewModels, coroutines, StateFlow |
+| Exam attendance | NFC |
 
-Read the [architecture notes](docs/ARCHITECTURE.md) for how the main parts connect.
+[How the app works](docs/ARCHITECTURE.md) | [Team credits](ATTRIBUTION.md)
 
 ---
 
-DeferWiz was developed by **Tarun Puri, Mujtaba Nadeem, Ralph Francisco, and Micah Brink** as a MacEwan University course project, January to April 2026.
-
-This is a case study of the original team app. The source code and APK are not included here.
-
-[Team credits](ATTRIBUTION.md)
+<sub>Developed at MacEwan University, January to April 2026, by Tarun Puri, Mujtaba Nadeem, Ralph Francisco, and Micah Brink. This case study contains screenshots and project documentation, not the original source code or APK.</sub>
