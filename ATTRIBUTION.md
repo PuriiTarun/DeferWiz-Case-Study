@@ -16,12 +16,16 @@ DeferWiz was developed as a four-person software engineering project. The team p
 
 The application and competition result are shared team work. [Individual contributions](docs/CONTRIBUTIONS.md) describes Tarun's role separately.
 
-## About this case study
+## Portfolio images and branding
 
 <img src="assets/product-overview.webp" alt="Selected screenshots of the original DeferWiz application" width="100%">
 
-The case study uses selected screenshots from the original application and explanatory diagrams prepared for the portfolio. The original source code, APK and backend configuration are not included.
+Tarun Puri designed the team branding and captured the screenshots presented in this case study. The screens depict an application developed by the four-person team. The diagrams were prepared for this portfolio to explain the project.
 
-Permission to publish team-produced screenshots and branding remains pending. No license to the original code is granted here. The exact award wording remains to be confirmed before public release.
+The original source code, APK and backend configuration are not included. No license to the original team code is granted by this case study.
+
+## Before public release
+
+The exact competition and IEEE recognition wording still needs confirmation. Publication of team-created application material may be subject to any applicable team, course or university permissions, independently of who created the screenshots and branding.
 
 [Return to the case study](README.md)
