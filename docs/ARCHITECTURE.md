@@ -1,29 +1,21 @@
-# Architecture
+# Technical implementation
 
-[Back to the case study](../README.md)
+[DeferWiz case study](../README.md)
 
-DeferWiz is an Android app with different interfaces for students, faculty, proctors, and administrators. The code behind those screens handles navigation, account state, and communication with Supabase.
+The application combines a native Android interface with Supabase authentication and data services. Students, faculty, proctors and administrators use different screens within the app.
 
-## How the pieces connect
+<img src="../assets/architecture.svg" alt="Overview of Android screens, application logic, Supabase Auth and PostgreSQL" width="100%">
 
-<p align="center">
-  <img src="../assets/architecture.svg" alt="DeferWiz architecture: Compose screens connect through ViewModels and repositories to Supabase authentication and PostgreSQL data, with NFC as a separate device feature" width="100%">
-</p>
+## Authentication
 
-The diagram is a simplified overview, not a map of every class in the original application.
+Sign-in is one example of how the components interact. The Compose screen receives the user's input and passes the action to a ViewModel. The authentication repository communicates with Supabase Auth and returns the result to the application.
 
-## An example: signing in
+A successful password check isn't always the end of the process. Depending on the account state, the interface may need to request another verification step or display an error. The application includes email verification and TOTP two-factor authentication.
 
-When someone submits their sign-in details, the screen sends the action to its ViewModel. The authentication repository communicates with Supabase Auth, then sends the result back. The app can continue to the right screen, ask for another verification step, or show an error.
+## Application data and state
 
-That last part mattered when working on verification and two-factor authentication. The interface had to account for more than just a successful sign-in.
+PostgreSQL stores application data through Supabase. Repository classes connect the application to its data services, while ViewModels and StateFlow help the interface reflect changes in state. Coroutines support asynchronous operations.
 
-## Other parts of the app
+NFC exam-session login is another part of the Android application, separate from the ordinary request and scheduling workflows.
 
-**Stored data.** DeferWiz uses PostgreSQL through Supabase for application data such as requests and scheduling information.
-
-**Screen state.** ViewModels, coroutines, and StateFlow help connect user actions to changes shown in the Compose interface.
-
-**Attendance.** The team also worked on NFC-based exam attendance. It's a separate feature from submitting and reviewing requests.
-
-This case study doesn't include backend configuration, credentials, or the original implementation.
+The illustration describes the main components rather than every class or security control in the original implementation.

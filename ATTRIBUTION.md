@@ -1,10 +1,8 @@
-# Team and project credits
+# Project credits
 
-[Back to the case study](README.md)
+DeferWiz was developed at MacEwan University from January to April 2026.
 
-DeferWiz was built for a MacEwan University software engineering project from January to April 2026.
-
-**Team members**
+**Project team**
 
 - Tarun Puri
 - Mujtaba Nadeem
@@ -13,8 +11,6 @@ DeferWiz was built for a MacEwan University software engineering project from Ja
 
 The team placed second out of 32 teams in the project competition.
 
-## About this portfolio
+This case study contains selected screenshots and documentation of the original application. It does not include the team's source code, APK or backend configuration. Permission to publish team-produced screenshots and branding remains pending; no license to the original code is granted here.
 
-I wrote this case study to show the application and explain my involvement. The screenshots are from our original Android app. The source code, APK, and backend configuration aren't included here.
-
-Before the repository is made public, permission to publish the team's screenshots and branding still needs to be confirmed. This case study does not provide a license to the original application's source code.
+[Return to the case study](README.md)

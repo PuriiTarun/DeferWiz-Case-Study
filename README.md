@@ -1,71 +1,67 @@
-<div align="center">
-
 <img src="assets/hero.svg" alt="DeferWiz" width="100%">
 
-### One place to request, manage, and schedule deferred exams.
+*MacEwan University · Software engineering project · January to April 2026*
 
-**Kotlin** &nbsp;·&nbsp; **Jetpack Compose** &nbsp;·&nbsp; **Supabase** &nbsp;·&nbsp; **PostgreSQL**
+# DeferWiz
 
-[Explore the app](#inside-deferwiz) &nbsp;·&nbsp; [My contributions](#what-i-worked-on) &nbsp;·&nbsp; [Architecture](docs/ARCHITECTURE.md)
+DeferWiz is an Android application for managing university exam deferrals, from the initial student request to attendance at the rescheduled exam. It connects students, faculty, administrators and proctors through a single application, with separate interfaces for each role.
 
-</div>
+We developed DeferWiz as a four-person software engineering project at MacEwan University. Our team placed **second out of 32 teams** and received IEEE recognition.
 
----
+## Project context
 
-## A better way to handle exam deferrals
+An exam deferral involves more than submitting a form. A student needs to explain the request, faculty need to review it and provide availability, and someone needs to coordinate the exam session. We designed DeferWiz around those responsibilities.
 
-At university, requesting a deferred exam can involve forms, emails, and several people trying to coordinate a new date. For our software engineering project, we wanted to put the process in one Android app instead.
+<img src="assets/product-overview.webp" alt="Original DeferWiz welcome, faculty and accessibility screens" width="100%">
 
-We built **DeferWiz** for students, faculty, and administrators. Students can submit a request and track its progress. Faculty can review requests and manage availability. Administrators can organize sessions and see activity across the app.
+## How an exam deferral works
 
-**Our four-person team placed second out of 32 teams** in the 2026 project competition at MacEwan University.
+**Students** submit requests with their course, exam details and reason for deferral. They can track request statuses and communicate with faculty.
 
-<p align="center">
-  <img src="assets/product-overview.webp" alt="Original DeferWiz welcome, faculty and accessibility screens" width="100%">
-</p>
+**Faculty** review requests, manage availability and coordinate deferred examinations.
 
-## Inside DeferWiz
+**Administrators** oversee requests, manage exam rooms and sessions, and monitor activity through administrative analytics.
 
-### 01 / Getting into the app
+**Proctors** manage exam attendance, supported by NFC-based exam-session login.
 
-Registration and sign-in aren't just a single screen. We worked through email verification, password recovery, and TOTP two-factor authentication, with the interface responding to each step.
+<img src="assets/student-admin-workflows.webp" alt="Student deferral request form and administrator analytics" width="100%">
 
-<p align="center">
-  <img src="assets/workflow-details.webp" alt="Original registration and faculty availability screens" width="100%">
-</p>
+*Student request form and administrator analytics from the original application.*
 
-### 02 / From request to scheduling
+## Account security and accessibility
 
-Students enter the exam information and explain why they need a deferral. On the staff side, faculty can manage their availability and administrators can review activity and organize exam sessions.
+DeferWiz uses Supabase Auth for authentication and sessions. Users can verify their email, recover their password and enable time-based one-time password (TOTP) authentication using Google Authenticator.
 
-<p align="center">
-  <img src="assets/student-admin-workflows.webp" alt="Original student deferral form and administrator analytics screens" width="100%">
-</p>
+The app also includes real-time messaging, role-specific navigation, appearance settings and accessibility controls.
 
-### 03 / Different people, different screens
+## Developing the Android app
 
-<p align="center">
-  <img src="assets/role-overview.svg" alt="Three roles in DeferWiz: students submit and track requests, faculty review and set availability, and administrators organize sessions" width="100%">
-</p>
+My work focused on the interface and the connection between the Android application and Supabase. Authentication was a substantial part of that work.
 
-## What I worked on
+**Account verification and two-factor authentication.** I worked on registration, email verification and TOTP using Google Authenticator. The account screens needed to handle verification and recovery as well as ordinary sign-in.
 
-I spent a lot of time building and connecting the Android screens, especially the account and authentication flows. My work covered navigation, accessibility settings, TOTP two-factor authentication, and connecting parts of the interface to Supabase. I also worked on testing and debugging as the project came together.
+**Navigation and accessibility.** I built and connected screens in Jetpack Compose, including settings and accessibility controls. I also worked on the state changes that determine what users see as they move through the app.
 
-DeferWiz was a team project. Messaging, dashboards, and NFC-based attendance involved work from multiple members, so I don't present those as features I built alone.
+**Data integration.** I connected parts of the interface to Supabase and PostgreSQL-backed data, and tested and debugged the application during integration.
 
-[More about my contributions](docs/CONTRIBUTIONS.md)
+<img src="assets/workflow-details.webp" alt="Registration and faculty availability screens" width="100%">
 
-## Behind the screens
+*Registration and faculty availability illustrate two different workflows within the same application.*
 
-The Android app uses **Jetpack Compose** for the interface and **ViewModels, coroutines, and StateFlow** for screen state and asynchronous operations. **Supabase Auth** handles accounts, while **PostgreSQL** stores application data. The team also implemented **NFC** for exam attendance.
+## Technical implementation
 
-Rather than a large implementation diagram, the [architecture page](docs/ARCHITECTURE.md) shows where the UI, app logic, authentication, and data services connect.
+We used Kotlin and Jetpack Compose for Android, Supabase Auth for accounts, and PostgreSQL for application data. ViewModels, repositories, coroutines and StateFlow connect the interface to the underlying services. NFC was also used for exam-session login.
 
----
+<img src="assets/architecture.svg" alt="Android application architecture and Supabase services" width="100%">
 
-**Team:** Tarun Puri, Mujtaba Nadeem, Ralph Francisco, Micah Brink  
-**Project:** MacEwan University, January to April 2026  
-**Repository:** Portfolio case study, not a distribution of the original code or APK
+The [architecture notes](docs/ARCHITECTURE.md) explain the sign-in flow and the relationship between these components. My [contribution notes](docs/CONTRIBUTIONS.md) cover my individual work in more detail.
 
-[Team credits and publication notes](ATTRIBUTION.md)
+## Project outcome
+
+By April 2026, our team had developed an Android application covering student requests, faculty scheduling, administration and exam attendance.
+
+DeferWiz gave me practical experience connecting mobile interfaces to authentication and database services within a larger team application.
+
+**Team:** Tarun Puri, Mujtaba Nadeem, Ralph Francisco and Micah Brink.
+
+[Project credits](ATTRIBUTION.md) · This repository documents the project; the original source code and APK are not included.
