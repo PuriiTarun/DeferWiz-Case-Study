@@ -1,21 +1,35 @@
-# Technical implementation
+<img src="../assets/deferwiz-logo.png" alt="DeferWiz" width="96" align="right">
 
-[DeferWiz case study](../README.md)
+# System architecture
 
-The application combines a native Android interface with Supabase authentication and data services. Students, faculty, proctors and administrators use different screens within the app.
+**How the Android application connects four user roles to shared services.**
 
-<img src="../assets/architecture.svg" alt="Overview of Android screens, application logic, Supabase Auth and PostgreSQL" width="100%">
+[DeferWiz](../README.md)
 
-## Authentication
+<img src="../assets/architecture.svg" alt="Android interface, application logic and Supabase services" width="100%">
 
-Sign-in is one example of how the components interact. The Compose screen receives the user's input and passes the action to a ViewModel. The authentication repository communicates with Supabase Auth and returns the result to the application.
+The four roles have different responsibilities, but their screens depend on the same underlying account and exam data. A student request needs to remain connected to faculty review, scheduling and attendance as it moves through the application.
 
-A successful password check isn't always the end of the process. Depending on the account state, the interface may need to request another verification step or display an error. The application includes email verification and TOTP two-factor authentication.
+## From an interface action to backend data
 
-## Application data and state
+<img src="../assets/data-flow.svg" alt="Compose sends an action to a ViewModel, repositories access services, and StateFlow exposes updated interface state" width="100%">
 
-PostgreSQL stores application data through Supabase. Repository classes connect the application to its data services, while ViewModels and StateFlow help the interface reflect changes in state. Coroutines support asynchronous operations.
+Compose handles the interface and Navigation Compose connects screens. ViewModels manage screen state, while repositories handle operations involving accounts, requests and other application data. Coroutines allow asynchronous work and StateFlow exposes observable state.
 
-NFC exam-session login is another part of the Android application, separate from the ordinary request and scheduling workflows.
+Supabase provides Auth, PostgREST, Storage and Realtime services. PostgreSQL holds relational application data. Hilt is included for dependency injection, and Ktor with OkHttp supports networking.
 
-The illustration describes the main components rather than every class or security control in the original implementation.
+## Authentication is more than a password
+
+<img src="../assets/account-flow.svg" alt="Registration email verification and conditional TOTP sign-in challenge" width="100%">
+
+A sign-in action passes from the Compose screen through the ViewModel and authentication repository to Supabase Auth. Depending on the account state, the interface may need to show an additional verification step rather than proceed directly to the application.
+
+Authentication identifies the account. Access to role-specific operations is a separate authorization concern; the diagrams do not establish that every backend permission has been audited.
+
+## Device features and local state
+
+NFC attendance uses Android's host card emulation and reader capabilities rather than the ordinary account sign-in flow. Accessibility and appearance preferences are persisted locally through DataStore.
+
+These diagrams describe the major components, not every class, database relationship or security control.
+
+[Next: Implementation walkthrough](IMPLEMENTATION.md) · [My contributions](CONTRIBUTIONS.md)

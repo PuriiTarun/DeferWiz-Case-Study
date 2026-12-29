@@ -1,16 +1,27 @@
+<img src="assets/deferwiz-logo.png" alt="DeferWiz" width="96" align="right">
+
 # Project credits
 
-DeferWiz was developed at MacEwan University from January to April 2026.
+**MacEwan University | January to April 2026**
 
-**Project team**
+[DeferWiz case study](README.md)
 
-- Tarun Puri
-- Mujtaba Nadeem
-- Ralph Francisco
-- Micah Brink
+<img src="assets/project-result.svg" alt="Second place out of 32 teams, IEEE recognition and four-person team" width="100%">
 
-The team placed second out of 32 teams in the project competition.
+DeferWiz was developed as a four-person software engineering project. The team placed second out of 32 teams in the project competition and received IEEE recognition.
 
-This case study contains selected screenshots and documentation of the original application. It does not include the team's source code, APK or backend configuration. Permission to publish team-produced screenshots and branding remains pending; no license to the original code is granted here.
+## Development team
+
+**Tarun Puri** · **Mujtaba Nadeem** · **Ralph Francisco** · **Micah Brink**
+
+The application and competition result are shared team work. [Individual contributions](docs/CONTRIBUTIONS.md) describes Tarun's role separately.
+
+## About this case study
+
+<img src="assets/product-overview.webp" alt="Selected screenshots of the original DeferWiz application" width="100%">
+
+The case study uses selected screenshots from the original application and explanatory diagrams prepared for the portfolio. The original source code, APK and backend configuration are not included.
+
+Permission to publish team-produced screenshots and branding remains pending. No license to the original code is granted here. The exact award wording remains to be confirmed before public release.
 
 [Return to the case study](README.md)
