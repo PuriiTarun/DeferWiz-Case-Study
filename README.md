@@ -46,7 +46,14 @@ Supabase Auth handles account authentication. The two-factor authentication repo
 
 ## My role
 
-I developed a substantial portion of the Android application, working on the interface, account security and backend integration. My work included email verification, TOTP authentication, navigation, accessibility, database and API integration, NFC exam-session login, and testing and debugging.
+I developed a substantial portion of the Android application, from interface development and application architecture to account security, database integration and NFC attendance.
+
+<img src="assets/contribution-map.svg" alt="Eight areas of my engineering contributions" width="100%">
+
+- **Android and architecture:** Kotlin, Jetpack Compose, reusable components, navigation, ViewModels, repositories and state management.
+- **Security and device integration:** registration, sign-in, email verification, password recovery, TOTP, session management and NFC exam-session login.
+- **Backend and product workflows:** database design, queries, APIs, Supabase, PostgreSQL and functionality across all four user roles.
+- **Engineering and usability:** accessibility, testing, debugging, integration, planning and documentation.
 
 [Read my engineering contributions](docs/CONTRIBUTIONS.md)
 
