@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 680" role="img" aria-labelledby="title desc">
+<title id="title">DeferWiz architecture overview</title><desc id="desc">Three layers: Android screens built with Jetpack Compose, application logic using ViewModels and repositories, and Supabase services for authentication and PostgreSQL data. NFC is a separate device-side feature.</desc>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#140F25"/><stop offset="1" stop-color="#221438"/></linearGradient><linearGradient id="p" x2="1"><stop stop-color="#9C7CE9"/><stop offset="1" stop-color="#7052C5"/></linearGradient></defs>
+<rect width="1100" height="680" rx="24" fill="url(#b)"/>
+<text x="56" y="59" font-family="Arial,sans-serif" font-size="15" letter-spacing="3" fill="#C6B5FF">DEFERWIZ / ANDROID ARCHITECTURE</text>
+<text x="56" y="108" font-family="Arial,sans-serif" font-size="30" fill="#FAF8FF" font-weight="700">From the screen to the service.</text>
+<g font-family="Arial,sans-serif">
+<rect x="56" y="146" width="988" height="111" rx="17" fill="#342449" stroke="#8060B1"/>
+<rect x="78" y="164" width="7" height="72" rx="3" fill="url(#p)"/>
+<text x="115" y="188" fill="#CFC0EE" font-size="15" letter-spacing="2">ANDROID INTERFACE</text><text x="115" y="222" fill="white" font-size="27" font-weight="700">Jetpack Compose screens</text>
+<text x="1015" y="205" fill="#D4C4F4" font-size="17" text-anchor="end">Student  ·  Faculty  ·  Proctor  ·  Admin</text>
+<path d="M550 257 V294" stroke="#AA94D8" stroke-width="4" stroke-linecap="round"/><path d="M540 283 L550 296 L560 283" stroke="#AA94D8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="56" y="302" width="988" height="115" rx="17" fill="#2A213C" stroke="#5A4973"/>
+<rect x="78" y="321" width="7" height="74" rx="3" fill="#8563C5"/>
+<text x="115" y="345" fill="#CFC0EE" font-size="15" letter-spacing="2">APPLICATION LOGIC</text><text x="115" y="382" fill="white" font-size="27" font-weight="700">ViewModels, navigation and repositories</text>
+<text x="1015" y="373" fill="#D4C4F4" font-size="17" text-anchor="end">Coroutines  ·  StateFlow</text>
+<path d="M550 417 V456" stroke="#AA94D8" stroke-width="4" stroke-linecap="round"/><path d="M540 446 L550 458 L560 446" stroke="#AA94D8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="56" y="465" width="477" height="112" rx="17" fill="#342449" stroke="#8060B1"/>
+<text x="84" y="505" fill="#CFC0EE" font-size="15" letter-spacing="2">ACCOUNTS</text><text x="84" y="548" fill="#FFF" font-size="27" font-weight="700">Supabase Auth</text>
+<rect x="567" y="465" width="477" height="112" rx="17" fill="#342449" stroke="#8060B1"/>
+<text x="595" y="505" fill="#CFC0EE" font-size="15" letter-spacing="2">APP DATA</text><text x="595" y="548" fill="#FFF" font-size="27" font-weight="700">Supabase / PostgreSQL</text>
+<path d="M56 609 H1044" stroke="#4B385F"/>
+<circle cx="73" cy="644" r="8" fill="#AC94E2"/>
+<text x="95" y="651" font-size="18" fill="#D6CBEA">NFC attendance is a separate device feature within the Android app.</text>
+</g></svg>
