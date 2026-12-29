@@ -1,23 +1,19 @@
-# What I worked on
+# Individual contributions
 
-[Back to the case study](../README.md)
+[DeferWiz case study](../README.md)
 
-My main focus was the Android side of DeferWiz. I worked on a substantial part of the UI and on connecting it to the services the app needed.
+I worked on a substantial portion of the Android application during our four-person project at MacEwan University.
 
-## Authentication and accounts
+## Account flows
 
-I worked on registration, sign-in, email verification, password recovery, and TOTP two-factor authentication. That meant connecting screens to Supabase Auth and handling the different account states people encounter, not just the initial login form.
+My work included registration, sign-in, email verification, password recovery and TOTP two-factor authentication. I connected account screens to Supabase Auth and worked on the different states the interface needed to display during verification.
 
-## Android interface
+## Interface development
 
-I built and connected screens throughout the app, including navigation, settings, and accessibility features. I also worked on updating screens as application state changed.
+I built and connected screens using Kotlin and Jetpack Compose, including navigation, settings and accessibility features. This involved working with application state as well as the appearance of the screens.
 
-## Integration, testing, and debugging
+## Integration and debugging
 
-I connected parts of the interface to Supabase and PostgreSQL-backed application data. I also helped test workflows and troubleshoot issues as the different parts were integrated.
+I worked on database and API integration, connecting parts of the interface to Supabase and PostgreSQL-backed data. I also tested and debugged workflows as the application came together.
 
-## Shared work
-
-The app was developed by four students. Messaging, role-based dashboards, and NFC attendance involved contributions across the team. I worked on parts of these areas, but I'm not claiming sole ownership of them.
-
-The second-place result among 32 teams was a team achievement.
+Messaging, role-specific dashboards and NFC exam attendance were shared team features. The competition result belongs to the entire team.
