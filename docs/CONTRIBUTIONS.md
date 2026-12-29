@@ -1,23 +1,23 @@
-# My contributions
+# What I worked on
 
-I worked on a large part of the Android app, especially its interface, account flows, and integration with Supabase.
+[Back to the case study](../README.md)
 
-## Areas I worked on
+My main focus was the Android side of DeferWiz. I worked on a substantial part of the UI and on connecting it to the services the app needed.
 
-**Android UI and navigation**
+## Authentication and accounts
 
-I built and connected screens across the app, including account screens, navigation, settings, and accessibility features. I also worked on how the interface responds to changes in application state.
+I worked on registration, sign-in, email verification, password recovery, and TOTP two-factor authentication. That meant connecting screens to Supabase Auth and handling the different account states people encounter, not just the initial login form.
 
-**Authentication**
+## Android interface
 
-I worked on registration, sign-in, email verification, password recovery, and TOTP two-factor authentication. This included connecting the screens to the authentication services and handling the different steps users go through.
+I built and connected screens throughout the app, including navigation, settings, and accessibility features. I also worked on updating screens as application state changed.
 
-**Supabase integration and testing**
+## Integration, testing, and debugging
 
-I connected parts of the interface to Supabase and PostgreSQL-backed data. I also contributed to testing and debugging throughout development.
+I connected parts of the interface to Supabase and PostgreSQL-backed application data. I also helped test workflows and troubleshoot issues as the different parts were integrated.
 
-## Working as a team
+## Shared work
 
-DeferWiz was developed by four students. Messaging, role-specific dashboards, and NFC-based exam attendance involved contributions across the team. I worked on parts of these features, but they weren't solely my work.
+The app was developed by four students. Messaging, role-based dashboards, and NFC attendance involved contributions across the team. I worked on parts of these areas, but I'm not claiming sole ownership of them.
 
-Our second-place finish among 32 teams was a team achievement.
+The second-place result among 32 teams was a team achievement.
