@@ -77,6 +77,6 @@ The original project includes JUnit, Espresso and Compose testing dependencies a
 
 <img src="../assets/project-result.svg" alt="Second place out of 32 teams, IEEE recognition and four-person team" width="100%">
 
-Our team placed second out of 32 teams. The result belongs to the entire team. The screenshots throughout this case study illustrate the shared application; they do not establish sole authorship of every feature.
+Our team placed second in the April 2026 Software Engineering Competition (Android Applications Development). I received a second-place certificate signed by the chair of the IEEE Northern Canada Section Computer Society & Communications Society Joint Chapter. We reported 32 participating teams; the certificate itself does not state a team count. The result belongs to the entire team. The screenshots illustrate our shared application, not sole authorship of every feature.
 
 [Implementation walkthrough](IMPLEMENTATION.md) · [Project credits](../ATTRIBUTION.md)
