@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 382" role="img" aria-labelledby="t d">
+<title id="t">DeferWiz role overview</title><desc id="d">Students submit and track requests. Faculty review requests and set availability. Administrators organize exam sessions.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#151024"/><stop offset="1" stop-color="#211536"/></linearGradient>
+<linearGradient id="line" x2="1"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#6D4FD6"/></linearGradient>
+</defs>
+<rect width="1200" height="382" rx="24" fill="url(#bg)"/>
+<text x="52" y="58" font-size="15" font-family="Arial,sans-serif" fill="#C4B5FD" letter-spacing="3">ONE APP / THREE PERSPECTIVES</text>
+<text x="52" y="105" font-size="31" font-weight="700" font-family="Arial,sans-serif" fill="#F7F4FF">Built around the people using it.</text>
+<path d="M52 145 H1148" stroke="#513C71" stroke-width="1"/>
+<g font-family="Arial,sans-serif">
+<g transform="translate(52 178)"><circle cx="28" cy="27" r="27" fill="#372453" stroke="#7857B0"/><text x="28" y="36" font-size="22" text-anchor="middle" fill="#D9C9FF">01</text><text x="0" y="100" font-size="29" fill="#FFF" font-weight="700">Students</text><text x="0" y="136" font-size="19" fill="#D8CEE8">Submit a request</text><text x="0" y="165" font-size="19" fill="#D8CEE8">and track progress</text></g>
+<g transform="translate(430 178)"><circle cx="28" cy="27" r="27" fill="#372453" stroke="#7857B0"/><text x="28" y="36" font-size="22" text-anchor="middle" fill="#D9C9FF">02</text><text x="0" y="100" font-size="29" fill="#FFF" font-weight="700">Faculty</text><text x="0" y="136" font-size="19" fill="#D8CEE8">Review requests</text><text x="0" y="165" font-size="19" fill="#D8CEE8">and set availability</text></g>
+<g transform="translate(813 178)"><circle cx="28" cy="27" r="27" fill="#372453" stroke="#7857B0"/><text x="28" y="36" font-size="22" text-anchor="middle" fill="#D9C9FF">03</text><text x="0" y="100" font-size="29" fill="#FFF" font-weight="700">Administrators</text><text x="0" y="136" font-size="19" fill="#D8CEE8">Organize sessions</text><text x="0" y="165" font-size="19" fill="#D8CEE8">and view activity</text></g>
+</g>
+<path d="M397 192 V343 M778 192 V343" stroke="#49375D" stroke-width="1"/>
+</svg>
