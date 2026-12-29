@@ -1,28 +1,33 @@
-# Technical architecture
+# How DeferWiz works
 
-This overview describes the architecture at a level appropriate for a portfolio case study without exposing the team's implementation or backend configuration.
+DeferWiz is a native Android app built with Kotlin and Jetpack Compose. Students, faculty, proctors, and administrators have different screens for their parts of the exam deferral process.
 
-1. **Android UI:** Jetpack Compose screens display student and staff workflows.
-2. **Application state:** View models, navigation and coroutine/StateFlow-based state link user actions to repository operations.
-3. **Authentication:** Supabase Authentication supports email and Google sign-in. Account verification, recovery and TOTP challenge flows add state transitions that the UI must handle.
-4. **Data access:** Application repository classes communicate with Supabase-backed application data stored in PostgreSQL.
-5. **NFC:** Student and exam-session components handle device interaction related to exam attendance, with server-side verification design requiring a separate privacy/security review.
+## Android app
+
+Jetpack Compose handles the interface. Navigation and ViewModels connect the screens, while coroutines and StateFlow help manage changes in app state.
+
+## Accounts and data
+
+Supabase Auth manages sign-in and account sessions. The app includes email verification, account recovery, and TOTP two-factor authentication.
+
+Application data is stored in PostgreSQL through Supabase. The screens communicate with data and authentication services through the app's repository classes.
+
+## Exam attendance
+
+The team also worked on NFC-based exam attendance. It is a separate part of the app from the ordinary request and scheduling screens.
+
+## Sign-in flow
+
+This is a simplified view of how the Android interface connects to authentication:
 
 ```mermaid
-sequenceDiagram
-    participant User
-    participant UI as Compose screen
-    participant VM as View model
-    participant Auth as Auth repository
-    participant Service as Supabase Auth
-    User->>UI: Sign in
-    UI->>VM: Submit credentials
-    VM->>Auth: Request authentication
-    Auth->>Service: Authenticate
-    Service-->>Auth: Authentication result
-    Auth-->>VM: Account/session state
-    VM-->>UI: Verified next state or error
-    UI-->>User: Challenge, destination or recovery
+flowchart LR
+    A[Sign-in screen] --> B[ViewModel]
+    B --> C[Authentication repository]
+    C --> D[Supabase Auth]
+    D --> C
+    C --> B
+    B --> E[Next screen or error]
 ```
 
-The diagram is conceptual. It intentionally omits request parameters, endpoints, token formats, policy details and potentially sensitive keys. Confirm exact role permissions and final app behavior against the source before public claims.
+The diagram shows the main pieces, not the full implementation. It leaves out tokens, service configuration, and other security details.
