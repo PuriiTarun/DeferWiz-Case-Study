@@ -1,24 +1,16 @@
-# Image selection and privacy review
+# Screenshot review
 
-This private review contains **only three flattened screenshot compositions and one original SVG banner**, not the 79-image unsanitized archive. These files are prepared for review, not approved for public redistribution.
+This repository contains three image compositions made from the original 2026 DeferWiz Android screenshots and an SVG banner. No replacement app screens were generated.
 
-| Asset | Authentic screenshots | Privacy handling |
+| Image | Original screenshots | Changes |
 | --- | --- | --- |
-| `assets/hero.svg` | Text and vector design, no app screenshot | No student content |
-| `assets/product-overview.png` | S05, S50, S45 | No visible personal identifiers in reviewed regions |
-| `assets/workflow-details.png` | S02, S51 | Registration fields empty, faculty selection generic |
-| `assets/student-admin-workflows.png` | S63, S67 | Student name field covered with opaque pixels; administrator avatar and greeting covered; output flattened |
+| `product-overview.webp` | S05, S50, S45 | Frames and captions outside the screens |
+| `workflow-details.webp` | S02, S51 | Frames and captions outside the screens |
+| `student-admin-workflows.webp` | S63, S70 | Student name hidden; original admin analytics used instead of a dashboard with an identifying greeting; captions outside the screens |
+| `hero.svg` | No app screenshot | Existing typography-based artwork |
 
-## Exclusions
+All images have been flattened and re-encoded as WebP. The 79 original screenshots, contacts sheets, raw user records, credential setup screens and QR/token images were not included.
 
-- S25 authentication setup key and QR code, and S27 student token: excluded.
-- Named message threads, third-party profiles, user-management identity details, unverified operational records and original full-screen captures: excluded.
-- The unsanitized archive, contact sheets, CSV inventory and personal source paths are not part of the proposed repository.
+Before publishing the repository, confirm teammate and course permissions to show the original app screens, verify the exact award wording, and review the final images at full size. The figures on the admin screen come from the project, not from a university reporting system.
 
-## Remaining release gates
-
-- Confirm team/course ownership and permission to distribute these screenshots.
-- Confirm exact award wording and claims against verifiable source.
-- Review flattened full-resolution exports visually before changing visibility.
-- Consider whether retained dashboard sample values should be annotated more prominently.
-- Do not publish or merge without user approval.
+Screens S25 (authenticator setup key and QR) and S27 (student presence token) remain excluded.
