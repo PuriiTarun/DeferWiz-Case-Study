@@ -1,65 +1,71 @@
-<p align="center">
-  <img src="assets/hero.svg" alt="DeferWiz" width="100%">
-</p>
+<div align="center">
 
-<p align="center">
-  <strong>Exam deferrals, from request to scheduling, in one Android app.</strong>
-</p>
+<img src="assets/hero.svg" alt="DeferWiz" width="100%">
 
-<p align="center">
-  Kotlin | Jetpack Compose | Supabase | PostgreSQL
-</p>
+### One place to request, manage, and schedule deferred exams.
 
-## About DeferWiz
+**Kotlin** &nbsp;·&nbsp; **Jetpack Compose** &nbsp;·&nbsp; **Supabase** &nbsp;·&nbsp; **PostgreSQL**
 
-DeferWiz was our software engineering project at MacEwan University in early 2026. We wanted to make the exam deferral process easier to manage without relying on a chain of emails and forms.
+[Explore the app](#inside-deferwiz) &nbsp;·&nbsp; [My contributions](#what-i-worked-on) &nbsp;·&nbsp; [Architecture](docs/ARCHITECTURE.md)
 
-Students can submit a request and check its progress. Faculty can review requests and set their availability. Administrators can manage exam sessions and see what's happening across the app.
-
-Our four-person team placed **second out of 32 teams** in the project competition.
-
-## The app
-
-<p align="center">
-  <img src="assets/product-overview.webp" alt="Welcome screen, faculty tools, and accessibility settings in DeferWiz" width="100%">
-</p>
-
-**Accounts and scheduling**
-
-The app includes registration, account verification, password recovery, and two-factor authentication. Faculty can also set their availability for deferred exams.
-
-<p align="center">
-  <img src="assets/workflow-details.webp" alt="Registration and faculty scheduling screens" width="100%">
-</p>
-
-**Student requests and administration**
-
-Students can enter their course and exam details and explain their request. Administrators have tools for reviewing activity and organizing sessions.
-
-<p align="center">
-  <img src="assets/student-admin-workflows.webp" alt="Student request form and administrator analytics" width="100%">
-</p>
-
-## What I built
-
-I worked on much of the Android interface, particularly the account and authentication flows, navigation, settings, and accessibility features. I also connected screens to Supabase and helped test and debug the app.
-
-Other features, including messaging, dashboards, and NFC attendance, were developed across the team.
-
-You can read more about my involvement in [my contributions](docs/CONTRIBUTIONS.md).
-
-## Technology
-
-| Area | Used |
-| --- | --- |
-| Android | Kotlin, Jetpack Compose |
-| Authentication | Supabase Auth, email verification, TOTP |
-| Database | PostgreSQL |
-| App state | ViewModels, coroutines, StateFlow |
-| Exam attendance | NFC |
-
-[How the app works](docs/ARCHITECTURE.md) | [Team credits](ATTRIBUTION.md)
+</div>
 
 ---
 
-<sub>Developed at MacEwan University, January to April 2026, by Tarun Puri, Mujtaba Nadeem, Ralph Francisco, and Micah Brink. This case study contains screenshots and project documentation, not the original source code or APK.</sub>
+## A better way to handle exam deferrals
+
+At university, requesting a deferred exam can involve forms, emails, and several people trying to coordinate a new date. For our software engineering project, we wanted to put the process in one Android app instead.
+
+We built **DeferWiz** for students, faculty, and administrators. Students can submit a request and track its progress. Faculty can review requests and manage availability. Administrators can organize sessions and see activity across the app.
+
+**Our four-person team placed second out of 32 teams** in the 2026 project competition at MacEwan University.
+
+<p align="center">
+  <img src="assets/product-overview.webp" alt="Original DeferWiz welcome, faculty and accessibility screens" width="100%">
+</p>
+
+## Inside DeferWiz
+
+### 01 / Getting into the app
+
+Registration and sign-in aren't just a single screen. We worked through email verification, password recovery, and TOTP two-factor authentication, with the interface responding to each step.
+
+<p align="center">
+  <img src="assets/workflow-details.webp" alt="Original registration and faculty availability screens" width="100%">
+</p>
+
+### 02 / From request to scheduling
+
+Students enter the exam information and explain why they need a deferral. On the staff side, faculty can manage their availability and administrators can review activity and organize exam sessions.
+
+<p align="center">
+  <img src="assets/student-admin-workflows.webp" alt="Original student deferral form and administrator analytics screens" width="100%">
+</p>
+
+### 03 / Different people, different screens
+
+<p align="center">
+  <img src="assets/role-overview.svg" alt="Three roles in DeferWiz: students submit and track requests, faculty review and set availability, and administrators organize sessions" width="100%">
+</p>
+
+## What I worked on
+
+I spent a lot of time building and connecting the Android screens, especially the account and authentication flows. My work covered navigation, accessibility settings, TOTP two-factor authentication, and connecting parts of the interface to Supabase. I also worked on testing and debugging as the project came together.
+
+DeferWiz was a team project. Messaging, dashboards, and NFC-based attendance involved work from multiple members, so I don't present those as features I built alone.
+
+[More about my contributions](docs/CONTRIBUTIONS.md)
+
+## Behind the screens
+
+The Android app uses **Jetpack Compose** for the interface and **ViewModels, coroutines, and StateFlow** for screen state and asynchronous operations. **Supabase Auth** handles accounts, while **PostgreSQL** stores application data. The team also implemented **NFC** for exam attendance.
+
+Rather than a large implementation diagram, the [architecture page](docs/ARCHITECTURE.md) shows where the UI, app logic, authentication, and data services connect.
+
+---
+
+**Team:** Tarun Puri, Mujtaba Nadeem, Ralph Francisco, Micah Brink  
+**Project:** MacEwan University, January to April 2026  
+**Repository:** Portfolio case study, not a distribution of the original code or APK
+
+[Team credits and publication notes](ATTRIBUTION.md)
