@@ -1,33 +1,22 @@
-# How DeferWiz works
+# Architecture
 
-DeferWiz is a native Android app built with Kotlin and Jetpack Compose. Students, faculty, proctors, and administrators have different screens for their parts of the exam deferral process.
+DeferWiz is a Kotlin Android app built with Jetpack Compose. It has separate screens for students, faculty, proctors, and administrators.
 
-## Android app
+## Main components
 
-Jetpack Compose handles the interface. Navigation and ViewModels connect the screens, while coroutines and StateFlow help manage changes in app state.
+| Component | What it does |
+| --- | --- |
+| **Jetpack Compose** | Displays the screens and forms. |
+| **Navigation and ViewModels** | Manage where users go and how screen state changes. |
+| **Coroutines and StateFlow** | Handle asynchronous work and updates to the interface. |
+| **Supabase Auth** | Handles sign-in, account sessions, and authentication-related flows. |
+| **Supabase and PostgreSQL** | Store and retrieve the application's data. |
+| **NFC** | Supports the team's exam attendance feature. |
 
-## Accounts and data
+## A sign-in example
 
-Supabase Auth manages sign-in and account sessions. The app includes email verification, account recovery, and TOTP two-factor authentication.
+A user enters their details on the Android sign-in screen. The ViewModel passes that request to the authentication repository, which communicates with Supabase Auth. The result comes back to the ViewModel so the app can show the next screen, request another verification step, or display an error.
 
-Application data is stored in PostgreSQL through Supabase. The screens communicate with data and authentication services through the app's repository classes.
+This is a simplified description of the sign-in flow. The full application has additional checks and states.
 
-## Exam attendance
-
-The team also worked on NFC-based exam attendance. It is a separate part of the app from the ordinary request and scheduling screens.
-
-## Sign-in flow
-
-This is a simplified view of how the Android interface connects to authentication:
-
-```mermaid
-flowchart LR
-    A[Sign-in screen] --> B[ViewModel]
-    B --> C[Authentication repository]
-    C --> D[Supabase Auth]
-    D --> C
-    C --> B
-    B --> E[Next screen or error]
-```
-
-The diagram shows the main pieces, not the full implementation. It leaves out tokens, service configuration, and other security details.
+The original source code and backend configuration are kept in the team's project, not this portfolio repository.
