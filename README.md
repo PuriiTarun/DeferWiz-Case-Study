@@ -42,13 +42,13 @@ Supabase Auth handles account authentication. The two-factor authentication repo
 
 **Accessibility.** Android DataStore persists preferences for theme, color vision modes, font scaling, high-contrast text and reduced motion.
 
-[Explore the implementation, technology stack and testing notes](docs/IMPLEMENTATION.md) · [Architecture notes](docs/ARCHITECTURE.md)
+[System architecture](docs/ARCHITECTURE.md) · [Implementation walkthrough](docs/IMPLEMENTATION.md)
 
 ## My role
 
 I developed a substantial portion of the Android application, working on the interface, account security and backend integration. My work included email verification, TOTP authentication, navigation, accessibility, database and API integration, NFC exam-session login, and testing and debugging.
 
-[Individual contributions](docs/CONTRIBUTIONS.md)
+[Read my engineering contributions](docs/CONTRIBUTIONS.md)
 
 ---
 
