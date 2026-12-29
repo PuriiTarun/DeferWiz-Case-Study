@@ -1,21 +1,23 @@
-# What I worked on
+# My contributions
 
-DeferWiz was built by four students, and a lot of the features depended on work from more than one person. These are the parts I spent the most time on.
+I worked on a large part of the Android app, especially its interface, account flows, and integration with Supabase.
 
-## Android interface
+## Areas I worked on
 
-I built and connected screens across the application, including account screens, navigation, settings, and accessibility features. I also worked on how screens respond to changes in user and application state.
+**Android UI and navigation**
 
-## Authentication
+I built and connected screens across the app, including account screens, navigation, settings, and accessibility features. I also worked on how the interface responds to changes in application state.
 
-I worked on registration, sign-in, account verification, password recovery, and TOTP two-factor authentication. That included connecting the Android screens to the authentication services and handling the steps users see during these flows.
+**Authentication**
 
-## Data integration
+I worked on registration, sign-in, email verification, password recovery, and TOTP two-factor authentication. This included connecting the screens to the authentication services and handling the different steps users go through.
 
-I connected parts of the UI to Supabase and PostgreSQL-backed application data. I also helped test and debug issues as the screens and services came together.
+**Supabase integration and testing**
 
-## Team features
+I connected parts of the interface to Supabase and PostgreSQL-backed data. I also contributed to testing and debugging throughout development.
 
-Messaging, role-specific dashboards, and NFC exam attendance were part of the wider team project. I contributed to work in these areas, but I'm not presenting those features as solely mine.
+## Working as a team
 
-The second-place result was earned by the four-person team.
+DeferWiz was developed by four students. Messaging, role-specific dashboards, and NFC-based exam attendance involved contributions across the team. I worked on parts of these features, but they weren't solely my work.
+
+Our second-place finish among 32 teams was a team achievement.
