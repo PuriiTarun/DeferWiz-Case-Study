@@ -1,10 +1,8 @@
-<div align="center">
+<p align="center">
   <img src="assets/hero.svg" alt="DeferWiz" width="100%" />
-
-  **Android app for managing exam deferrals**
-
-  Kotlin · Jetpack Compose · Supabase · PostgreSQL
-</div>
+</p>
+<p align="center"><strong>Android app for managing exam deferrals</strong></p>
+<p align="center">Kotlin · Jetpack Compose · Supabase · PostgreSQL</p>
 
 ## Why we built it
 
