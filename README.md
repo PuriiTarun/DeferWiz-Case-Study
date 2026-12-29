@@ -1,67 +1,137 @@
-<img src="assets/hero.svg" alt="DeferWiz" width="100%">
-
-*MacEwan University · Software engineering project · January to April 2026*
+<p align="center">
+  <img src="assets/deferwiz-logo.png" alt="DeferWiz logo" width="280">
+</p>
 
 # DeferWiz
 
-DeferWiz is an Android application for managing university exam deferrals, from the initial student request to attendance at the rescheduled exam. It connects students, faculty, administrators and proctors through a single application, with separate interfaces for each role.
+*MacEwan University | Software engineering project | January to April 2026*
 
-We developed DeferWiz as a four-person software engineering project at MacEwan University. Our team placed **second out of 32 teams** and received IEEE recognition.
+## About
 
-## Project context
+DeferWiz is an Android application for managing university exam deferrals, from the initial student request to attendance at the rescheduled exam. It connects students, faculty, administrators and proctors within one application.
 
-An exam deferral involves more than submitting a form. A student needs to explain the request, faculty need to review it and provide availability, and someone needs to coordinate the exam session. We designed DeferWiz around those responsibilities.
+An exam deferral requires more than a request form. Faculty must review the request, availability and exam rooms need to be coordinated, and students need to receive scheduling information. We developed DeferWiz around these responsibilities, with separate interfaces for each role.
 
-<img src="assets/product-overview.webp" alt="Original DeferWiz welcome, faculty and accessibility screens" width="100%">
+Our four-person team placed **second out of 32 teams** and received IEEE recognition.
 
-## How an exam deferral works
+## Application overview
 
-**Students** submit requests with their course, exam details and reason for deferral. They can track request statuses and communicate with faculty.
+<img src="assets/product-overview.webp" alt="Original welcome, faculty and accessibility screens" width="100%">
 
-**Faculty** review requests, manage availability and coordinate deferred examinations.
+| Role | Responsibilities |
+| --- | --- |
+| Student | Submit and track requests, communicate with faculty and access exam information. |
+| Faculty | Review requests, approve and assign exams, upload exams and manage availability. |
+| Administrator | Manage users, rooms and exam sessions, and review analytics. |
+| Proctor | Support exam attendance and scheduling availability. |
 
-**Administrators** oversee requests, manage exam rooms and sessions, and monitor activity through administrative analytics.
+<img src="assets/student-admin-workflows.webp" alt="Student request form and administrator analytics" width="100%">
 
-**Proctors** manage exam attendance, supported by NFC-based exam-session login.
+## System architecture
 
-<img src="assets/student-admin-workflows.webp" alt="Student deferral request form and administrator analytics" width="100%">
+<img src="assets/architecture.svg" alt="Compose screens, ViewModels, repositories, Supabase Auth and PostgreSQL" width="100%">
 
-*Student request form and administrator analytics from the original application.*
+DeferWiz uses a native Android interface written in Kotlin. Compose screens interact with ViewModels and repository classes, separating interface state from backend operations. Supabase provides authentication, database access, storage and real-time services.
 
-## Account security and accessibility
-
-DeferWiz uses Supabase Auth for authentication and sessions. Users can verify their email, recover their password and enable time-based one-time password (TOTP) authentication using Google Authenticator.
-
-The app also includes real-time messaging, role-specific navigation, appearance settings and accessibility controls.
-
-## Developing the Android app
-
-My work focused on the interface and the connection between the Android application and Supabase. Authentication was a substantial part of that work.
-
-**Account verification and two-factor authentication.** I worked on registration, email verification and TOTP using Google Authenticator. The account screens needed to handle verification and recovery as well as ordinary sign-in.
-
-**Navigation and accessibility.** I built and connected screens in Jetpack Compose, including settings and accessibility controls. I also worked on the state changes that determine what users see as they move through the app.
-
-**Data integration.** I connected parts of the interface to Supabase and PostgreSQL-backed data, and tested and debugged the application during integration.
-
-<img src="assets/workflow-details.webp" alt="Registration and faculty availability screens" width="100%">
-
-*Registration and faculty availability illustrate two different workflows within the same application.*
+The diagram is a high-level overview rather than a complete map of the source code.
 
 ## Technical implementation
 
-We used Kotlin and Jetpack Compose for Android, Supabase Auth for accounts, and PostgreSQL for application data. ViewModels, repositories, coroutines and StateFlow connect the interface to the underlying services. NFC was also used for exam-session login.
+<details>
+<summary><strong>Authentication and account security</strong></summary>
 
-<img src="assets/architecture.svg" alt="Android application architecture and Supabase services" width="100%">
+Registration includes email verification, and password recovery has separate email, OTP and password screens. Supabase Auth manages authentication.
 
-The [architecture notes](docs/ARCHITECTURE.md) explain the sign-in flow and the relationship between these components. My [contribution notes](docs/CONTRIBUTIONS.md) cover my individual work in more detail.
+The two-factor authentication repository handles TOTP enrollment, enrollment verification, sign-in challenges and disabling a factor. Google Authenticator generates verification codes. The app tracks pending sign-in challenges so the interface can respond to unfinished verification steps.
+
+</details>
+
+<details>
+<summary><strong>Android application architecture</strong></summary>
+
+Jetpack Compose and Navigation Compose provide the interface and navigation. ViewModels manage screen state, coroutines support asynchronous operations, and StateFlow exposes observable state to the interface. Repository classes handle authentication, requests, messaging and other application data. Hilt is included for dependency injection.
+
+</details>
+
+<details>
+<summary><strong>Database and backend integration</strong></summary>
+
+The application uses Supabase's Kotlin client, including Auth, PostgREST, Storage and Realtime modules. PostgreSQL is the underlying relational database. Repository classes provide operations for courses, deferral requests, exam enrollment, rooms and sessions. The Android build includes Ktor with OkHttp for networking.
+
+</details>
+
+<details>
+<summary><strong>Exam deferral and scheduling</strong></summary>
+
+Students submit exam information and a reason for their request. Faculty can review requests, approve and assign exams, upload exam material and manage availability. Administrative screens cover rooms, sessions and user management.
+
+<img src="assets/workflow-details.webp" alt="Registration and faculty availability screens" width="100%">
+
+</details>
+
+<details>
+<summary><strong>NFC exam attendance</strong></summary>
+
+The application includes a student ID host card emulation service and an NFC attendance reader. The reader uses Android's NFC adapter and IsoDep communication to interact with a compatible device during attendance. This is separate from ordinary account sign-in.
+
+</details>
+
+<details>
+<summary><strong>Messaging and notifications</strong></summary>
+
+Request messaging is organized around conversations associated with deferral requests. The messaging repository supports loading conversations, sending messages and tracking read state. The application also includes administrative direct messaging and notification repositories. Supabase Realtime is included in the application dependencies.
+
+</details>
+
+<details>
+<summary><strong>Accessibility and appearance</strong></summary>
+
+The settings repository uses Android DataStore to persist preferences and exposes them through StateFlow. Settings include theme selection, color vision modes, font scaling, high-contrast text and reduced motion.
+
+</details>
+
+## My contributions
+
+I developed a substantial portion of the Android application, particularly the interface and account flows. My work included email verification, TOTP two-factor authentication, navigation, accessibility settings, database and API integration, and testing and debugging.
+
+I also contributed to NFC exam-session login. Messaging, dashboards and attendance were shared team features.
+
+[Individual contribution notes](docs/CONTRIBUTIONS.md)
+
+## Testing and validation
+
+During development, I tested and debugged application workflows and backend integration. The original project includes unit and instrumentation test scaffolding, with JUnit, Espresso and Compose testing dependencies.
+
+The original application has not been rebuilt or tested for this portfolio revision, so no automated test results or coverage figures are reported here.
+
+## Tech stack
+
+| Area | Technologies |
+| --- | --- |
+| Android | Kotlin, Jetpack Compose, Material 3, Navigation Compose |
+| Application state | ViewModels, coroutines, StateFlow |
+| Dependency injection | Hilt |
+| Backend | Supabase Auth, PostgREST, Storage, Realtime, PostgreSQL |
+| Networking | Ktor, OkHttp |
+| Preferences | Android DataStore |
+| Device integration | Android NFC, host card emulation |
+| Testing dependencies | JUnit, Espresso, Compose UI testing |
 
 ## Project outcome
 
-By April 2026, our team had developed an Android application covering student requests, faculty scheduling, administration and exam attendance.
+The team completed the application as a university software engineering project and placed second among 32 teams. The project gave me practical experience developing a native Android interface, integrating authentication and database services, and working on features that span several user roles.
 
-DeferWiz gave me practical experience connecting mobile interfaces to authentication and database services within a larger team application.
+## References
 
-**Team:** Tarun Puri, Mujtaba Nadeem, Ralph Francisco and Micah Brink.
+- [Jetpack Compose](https://developer.android.com/compose)
+- [Android ViewModel](https://developer.android.com/topic/libraries/architecture/viewmodel)
+- [Kotlin coroutines](https://kotlinlang.org/docs/coroutines-overview.html)
+- [Supabase documentation](https://supabase.com/docs)
+- [Android NFC](https://developer.android.com/develop/connectivity/nfc)
+- [Technical architecture notes](docs/ARCHITECTURE.md)
 
-[Project credits](ATTRIBUTION.md) · This repository documents the project; the original source code and APK are not included.
+## Team
+
+Tarun Puri, Mujtaba Nadeem, Ralph Francisco and Micah Brink.
+
+[Project credits](ATTRIBUTION.md). This repository is a portfolio case study; the original source code, APK and backend configuration are not included.
